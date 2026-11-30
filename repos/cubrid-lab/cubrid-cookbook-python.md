@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [85]</a> › CUBRID Cookbook</p>
 
-<p align="center"><a href="https://github.com/cubrid-lab/cubrid-cookbook-python">cubrid-lab/cubrid-cookbook-python</a> · 28 stars · 3 contributions</p>
+<p align="center"><a href="https://github.com/cubrid-lab/cubrid-cookbook-python">cubrid-lab/cubrid-cookbook-python</a> · 29 stars · 3 contributions</p>
 
 ---
 
