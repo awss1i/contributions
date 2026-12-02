@@ -1,6 +1,6 @@
 <h1 align="center">UniGetUI</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [85]</a> › UniGetUI</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [88]</a> › UniGetUI</p>
 
 <p align="center"><a href="https://github.com/Devolutions/UniGetUI">Devolutions/UniGetUI</a> · 27k stars · 4 contributions</p>
 

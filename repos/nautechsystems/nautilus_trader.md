@@ -1,6 +1,6 @@
 <h1 align="center">Nautilus Trader</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [85]</a> › Nautilus Trader</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [88]</a> › Nautilus Trader</p>
 
 <p align="center"><a href="https://github.com/nautechsystems/nautilus_trader">nautechsystems/nautilus_trader</a> · 32k stars · 5 contributions</p>
 

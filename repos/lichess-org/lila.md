@@ -1,6 +1,6 @@
 <h1 align="center">Lichess</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [85]</a> › Lichess</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [88]</a> › Lichess</p>
 
 <p align="center"><a href="https://github.com/lichess-org/lila">lichess-org/lila</a> · 19k stars · 2 contributions</p>
 
