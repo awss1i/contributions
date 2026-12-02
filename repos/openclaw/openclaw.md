@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [85]</a> › OpenClaw</p>
 
-<p align="center"><a href="https://github.com/openclaw/openclaw">openclaw/openclaw</a> · 395k stars · 2 contributions</p>
+<p align="center"><a href="https://github.com/openclaw/openclaw">openclaw/openclaw</a> · 396k stars · 2 contributions</p>
 
 ---
 
