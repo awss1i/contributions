@@ -37,5 +37,6 @@
   "WordPress/gutenberg": "Gutenberg",
   "yeongseon/azure-functions-validation-python": "Azure Functions Validation",
   "ggml-org/llama.cpp": "llama.cpp",
-  "paperclipai/paperclip": "Paperclip"
+  "paperclipai/paperclip": "Paperclip",
+  "sveltejs/svelte": "Svelte"
 }
