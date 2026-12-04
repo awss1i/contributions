@@ -10,7 +10,7 @@
 | [Auth0 PHP](https://github.com/auth0/auth0-PHP) | 409 | [5 contributions](repos/auth0/auth0-PHP.md) | Nov 2026 |
 | [Caddy](https://github.com/caddyserver/caddy) | 80k | [4 contributions](repos/caddyserver/caddy.md) | Oct 2026 |
 | [UniGetUI](https://github.com/Devolutions/UniGetUI) | 27k | [4 contributions](repos/Devolutions/UniGetUI.md) | Oct 2026 |
-| [Kornia](https://github.com/kornia/kornia) | 12k | [4 contributions](repos/kornia/kornia.md) | Oct 2026 |
+| [Kornia](https://github.com/kornia/kornia) | 13k | [4 contributions](repos/kornia/kornia.md) | Oct 2026 |
 | [Azure Functions Validation](https://github.com/yeongseon/azure-functions-validation-python) | 13 | [4 contributions](repos/yeongseon/azure-functions-validation-python.md) | Oct 2026 |
 | [Ente](https://github.com/ente/ente) | 31k | [3 contributions](repos/ente/ente.md) | Nov 2026 |
 | [Gutenberg](https://github.com/WordPress/gutenberg) | 12k | [3 contributions](repos/WordPress/gutenberg.md) | Oct 2026 |
@@ -21,11 +21,11 @@
 | [Electron](https://github.com/electron/electron) | 124k | [2 contributions](repos/electron/electron.md) | Oct 2026 |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 95k | [2 contributions](repos/OpenHands/OpenHands.md) | Oct 2026 |
 | [Lichess](https://github.com/lichess-org/lila) | 19k | [2 contributions](repos/lichess-org/lila.md) | Oct 2026 |
-| [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | 6.3k | [2 contributions](repos/rlaope/oh-my-hermes.md) | Sep 2026 |
+| [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | 6.4k | [2 contributions](repos/rlaope/oh-my-hermes.md) | Sep 2026 |
 | [rusEFI](https://github.com/rusefi/rusefi) | 1.2k | [2 contributions](repos/rusefi/rusefi.md) | Oct 2026 |
 | [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | [2 contributions](repos/openfoodfacts/openfoodfacts-server.md) | Oct 2026 |
-| [Temps](https://github.com/gotempsh/temps) | 959 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
-| [OpenBoxes](https://github.com/openboxes/openboxes) | 938 | [2 contributions](repos/openboxes/openboxes.md) | Oct 2026 |
+| [Temps](https://github.com/gotempsh/temps) | 965 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
+| [OpenBoxes](https://github.com/openboxes/openboxes) | 939 | [2 contributions](repos/openboxes/openboxes.md) | Oct 2026 |
 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460k | [#70546](https://github.com/freeCodeCamp/freeCodeCamp/pull/70546) | Oct 2026 |
 | [Next.js](https://github.com/vercel/next.js) | 144k | [#99916](https://github.com/vercel/next.js/pull/99916) | Oct 2026 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | 137k | [#30335](https://github.com/ggml-org/llama.cpp/pull/30335) | Nov 2026 |
