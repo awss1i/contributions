@@ -9,7 +9,7 @@
 | [Nightscout](https://github.com/nightscout/cgm-remote-monitor) | 2.9k | [5 contributions](repos/nightscout/cgm-remote-monitor.md) | Oct 2026 |
 | [Auth0 PHP](https://github.com/auth0/auth0-PHP) | 409 | [5 contributions](repos/auth0/auth0-PHP.md) | Nov 2026 |
 | [Caddy](https://github.com/caddyserver/caddy) | 80k | [4 contributions](repos/caddyserver/caddy.md) | Oct 2026 |
-| [UniGetUI](https://github.com/Devolutions/UniGetUI) | 27k | [4 contributions](repos/Devolutions/UniGetUI.md) | Oct 2026 |
+| [UniGetUI](https://github.com/Devolutions/UniGetUI) | 28k | [4 contributions](repos/Devolutions/UniGetUI.md) | Oct 2026 |
 | [Kornia](https://github.com/kornia/kornia) | 13k | [4 contributions](repos/kornia/kornia.md) | Oct 2026 |
 | [Azure Functions Validation](https://github.com/yeongseon/azure-functions-validation-python) | 13 | [4 contributions](repos/yeongseon/azure-functions-validation-python.md) | Oct 2026 |
 | [Ente](https://github.com/ente/ente) | 31k | [3 contributions](repos/ente/ente.md) | Nov 2026 |
