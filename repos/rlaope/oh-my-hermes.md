@@ -1,6 +1,6 @@
 <h1 align="center">oh-my-hermes</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [88]</a> › oh-my-hermes</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [89]</a> › oh-my-hermes</p>
 
 <p align="center"><a href="https://github.com/rlaope/oh-my-hermes">rlaope/oh-my-hermes</a> · 6.4k stars · 2 contributions</p>
 

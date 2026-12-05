@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › Contributions [88]</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › Contributions [89]</p>
 
 <div align="center">
 
@@ -24,12 +24,12 @@
 | [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | 6.4k | [2 contributions](repos/rlaope/oh-my-hermes.md) | Sep 2026 |
 | [rusEFI](https://github.com/rusefi/rusefi) | 1.2k | [2 contributions](repos/rusefi/rusefi.md) | Oct 2026 |
 | [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | [2 contributions](repos/openfoodfacts/openfoodfacts-server.md) | Oct 2026 |
-| [Temps](https://github.com/gotempsh/temps) | 965 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
+| [Temps](https://github.com/gotempsh/temps) | 968 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
 | [OpenBoxes](https://github.com/openboxes/openboxes) | 939 | [2 contributions](repos/openboxes/openboxes.md) | Oct 2026 |
 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460k | [#70546](https://github.com/freeCodeCamp/freeCodeCamp/pull/70546) | Oct 2026 |
 | [Next.js](https://github.com/vercel/next.js) | 144k | [#99916](https://github.com/vercel/next.js/pull/99916) | Oct 2026 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | 137k | [#30335](https://github.com/ggml-org/llama.cpp/pull/30335) | Nov 2026 |
-| [Paperclip](https://github.com/paperclipai/paperclip) | 119k | [#15348](https://github.com/paperclipai/paperclip/pull/15348) | Nov 2026 |
+| [Paperclip](https://github.com/paperclipai/paperclip) | 120k | [#15348](https://github.com/paperclipai/paperclip/pull/15348) | Nov 2026 |
 | [Neovim](https://github.com/neovim/neovim) | 104k | [#42301](https://github.com/neovim/neovim/pull/42301) | Oct 2026 |
 | [Svelte](https://github.com/sveltejs/svelte) | 90k | [#19021](https://github.com/sveltejs/svelte/pull/19021) | Nov 2026 |
 | [ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51k | [#124767](https://github.com/ClickHouse/ClickHouse/pull/124767) | Oct 2026 |
@@ -44,5 +44,6 @@
 | [Astropy](https://github.com/astropy/astropy) | 5.4k | [#20514](https://github.com/astropy/astropy/pull/20514) | Oct 2026 |
 | [java-tron](https://github.com/tronprotocol/java-tron) | 4.2k | [#7045](https://github.com/tronprotocol/java-tron/pull/7045) | Oct 2026 |
 | [Scoop Main](https://github.com/ScoopInstaller/Main) | 1.9k | [#8636](https://github.com/ScoopInstaller/Main/pull/8636) | Oct 2026 |
+| [GiveWP](https://github.com/impress-org/givewp) | 368 | [#8628](https://github.com/impress-org/givewp/pull/8628) | Dec 2026 |
 
 </div>

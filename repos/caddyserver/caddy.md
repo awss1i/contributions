@@ -1,6 +1,6 @@
 <h1 align="center">Caddy</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [88]</a> › Caddy</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [89]</a> › Caddy</p>
 
 <p align="center"><a href="https://github.com/caddyserver/caddy">caddyserver/caddy</a> · 80k stars · 4 contributions</p>
 
