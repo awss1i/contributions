@@ -39,5 +39,6 @@
   "ggml-org/llama.cpp": "llama.cpp",
   "paperclipai/paperclip": "Paperclip",
   "sveltejs/svelte": "Svelte",
-  "impress-org/givewp": "GiveWP"
+  "impress-org/givewp": "GiveWP",
+  "yt-dlp/yt-dlp": "yt-dlp"
 }
