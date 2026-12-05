@@ -38,5 +38,6 @@
   "yeongseon/azure-functions-validation-python": "Azure Functions Validation",
   "ggml-org/llama.cpp": "llama.cpp",
   "paperclipai/paperclip": "Paperclip",
-  "sveltejs/svelte": "Svelte"
+  "sveltejs/svelte": "Svelte",
+  "impress-org/givewp": "GiveWP"
 }
