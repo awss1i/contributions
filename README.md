@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › Contributions [89]</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › Contributions [90]</p>
 
 <div align="center">
 
@@ -24,11 +24,12 @@
 | [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | 6.4k | [2 contributions](repos/rlaope/oh-my-hermes.md) | Sep 2026 |
 | [rusEFI](https://github.com/rusefi/rusefi) | 1.2k | [2 contributions](repos/rusefi/rusefi.md) | Oct 2026 |
 | [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | [2 contributions](repos/openfoodfacts/openfoodfacts-server.md) | Oct 2026 |
-| [Temps](https://github.com/gotempsh/temps) | 968 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
+| [Temps](https://github.com/gotempsh/temps) | 970 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
 | [OpenBoxes](https://github.com/openboxes/openboxes) | 939 | [2 contributions](repos/openboxes/openboxes.md) | Oct 2026 |
 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460k | [#70546](https://github.com/freeCodeCamp/freeCodeCamp/pull/70546) | Oct 2026 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 213k | [#18192](https://github.com/yt-dlp/yt-dlp/pull/18192) | Dec 2026 |
 | [Next.js](https://github.com/vercel/next.js) | 144k | [#99916](https://github.com/vercel/next.js/pull/99916) | Oct 2026 |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 137k | [#30335](https://github.com/ggml-org/llama.cpp/pull/30335) | Nov 2026 |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 138k | [#30335](https://github.com/ggml-org/llama.cpp/pull/30335) | Nov 2026 |
 | [Paperclip](https://github.com/paperclipai/paperclip) | 120k | [#15348](https://github.com/paperclipai/paperclip/pull/15348) | Nov 2026 |
 | [Neovim](https://github.com/neovim/neovim) | 104k | [#42301](https://github.com/neovim/neovim/pull/42301) | Oct 2026 |
 | [Svelte](https://github.com/sveltejs/svelte) | 90k | [#19021](https://github.com/sveltejs/svelte/pull/19021) | Nov 2026 |
