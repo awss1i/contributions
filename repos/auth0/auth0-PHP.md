@@ -1,6 +1,6 @@
 <h1 align="center">Auth0 PHP</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [91]</a> › Auth0 PHP</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [92]</a> › Auth0 PHP</p>
 
 <p align="center"><a href="https://github.com/auth0/auth0-PHP">auth0/auth0-PHP</a> · 409 stars · 5 contributions</p>
 

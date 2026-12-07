@@ -1,6 +1,6 @@
 <h1 align="center">PublishPress Capabilities</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [91]</a> › PublishPress Capabilities</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [92]</a> › PublishPress Capabilities</p>
 
 <p align="center"><a href="https://github.com/publishpress/publishpress-capabilities">publishpress/publishpress-capabilities</a> · 15 stars · 6 contributions</p>
 

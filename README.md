@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › Contributions [91]</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › Contributions [92]</p>
 
 <div align="center">
 
@@ -26,6 +26,7 @@
 | [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | [2 contributions](repos/openfoodfacts/openfoodfacts-server.md) | Oct 2026 |
 | [Temps](https://github.com/gotempsh/temps) | 974 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
 | [OpenBoxes](https://github.com/openboxes/openboxes) | 940 | [2 contributions](repos/openboxes/openboxes.md) | Oct 2026 |
+| [GiveWP](https://github.com/impress-org/givewp) | 368 | [2 contributions](repos/impress-org/givewp.md) | Dec 2026 |
 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460k | [#70546](https://github.com/freeCodeCamp/freeCodeCamp/pull/70546) | Oct 2026 |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 214k | [#18192](https://github.com/yt-dlp/yt-dlp/pull/18192) | Dec 2026 |
 | [Next.js](https://github.com/vercel/next.js) | 144k | [#99916](https://github.com/vercel/next.js/pull/99916) | Oct 2026 |
@@ -45,6 +46,5 @@
 | [Astropy](https://github.com/astropy/astropy) | 5.4k | [#20514](https://github.com/astropy/astropy/pull/20514) | Oct 2026 |
 | [java-tron](https://github.com/tronprotocol/java-tron) | 4.2k | [#7045](https://github.com/tronprotocol/java-tron/pull/7045) | Oct 2026 |
 | [Scoop Main](https://github.com/ScoopInstaller/Main) | 1.9k | [#8636](https://github.com/ScoopInstaller/Main/pull/8636) | Oct 2026 |
-| [GiveWP](https://github.com/impress-org/givewp) | 368 | [#8628](https://github.com/impress-org/givewp/pull/8628) | Dec 2026 |
 
 </div>

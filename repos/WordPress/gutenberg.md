@@ -1,6 +1,6 @@
 <h1 align="center">Gutenberg</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [91]</a> › Gutenberg</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [92]</a> › Gutenberg</p>
 
 <p align="center"><a href="https://github.com/WordPress/gutenberg">WordPress/gutenberg</a> · 12k stars · 3 contributions</p>
 
