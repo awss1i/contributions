@@ -1,6 +1,6 @@
 <h1 align="center">rusEFI</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [90]</a> › rusEFI</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [91]</a> › rusEFI</p>
 
 <p align="center"><a href="https://github.com/rusefi/rusefi">rusefi/rusefi</a> · 1.2k stars · 2 contributions</p>
 

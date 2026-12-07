@@ -1,8 +1,8 @@
 <h1 align="center">OpenBoxes</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [90]</a> › OpenBoxes</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [91]</a> › OpenBoxes</p>
 
-<p align="center"><a href="https://github.com/openboxes/openboxes">openboxes/openboxes</a> · 939 stars · 2 contributions</p>
+<p align="center"><a href="https://github.com/openboxes/openboxes">openboxes/openboxes</a> · 940 stars · 2 contributions</p>
 
 ---
 

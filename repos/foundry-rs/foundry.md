@@ -1,6 +1,6 @@
 <h1 align="center">Foundry</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [90]</a> › Foundry</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [91]</a> › Foundry</p>
 
 <p align="center"><a href="https://github.com/foundry-rs/foundry">foundry-rs/foundry</a> · 11k stars · 3 contributions</p>
 

@@ -1,6 +1,6 @@
 <h1 align="center">CUBRID Cookbook</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [90]</a> › CUBRID Cookbook</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [91]</a> › CUBRID Cookbook</p>
 
 <p align="center"><a href="https://github.com/cubrid-lab/cubrid-cookbook-python">cubrid-lab/cubrid-cookbook-python</a> · 29 stars · 3 contributions</p>
 
