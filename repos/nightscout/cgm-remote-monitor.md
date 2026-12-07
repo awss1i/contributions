@@ -1,6 +1,6 @@
 <h1 align="center">Nightscout</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [92]</a> › Nightscout</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [93]</a> › Nightscout</p>
 
 <p align="center"><a href="https://github.com/nightscout/cgm-remote-monitor">nightscout/cgm-remote-monitor</a> · 2.9k stars · 5 contributions</p>
 

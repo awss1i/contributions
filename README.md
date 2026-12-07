@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › Contributions [92]</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › Contributions [93]</p>
 
 <div align="center">
 
@@ -16,6 +16,7 @@
 | [Ente](https://github.com/ente/ente) | 31k | [3 contributions](repos/ente/ente.md) | Nov 2026 |
 | [Gutenberg](https://github.com/WordPress/gutenberg) | 12k | [3 contributions](repos/WordPress/gutenberg.md) | Oct 2026 |
 | [Foundry](https://github.com/foundry-rs/foundry) | 11k | [3 contributions](repos/foundry-rs/foundry.md) | Oct 2026 |
+| [GiveWP](https://github.com/impress-org/givewp) | 368 | [3 contributions](repos/impress-org/givewp.md) | Dec 2026 |
 | [CUBRID Cookbook](https://github.com/cubrid-lab/cubrid-cookbook-python) | 29 | [3 contributions](repos/cubrid-lab/cubrid-cookbook-python.md) | Sep 2026 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | 396k | [2 contributions](repos/openclaw/openclaw.md) | Oct 2026 |
 | [Electron](https://github.com/electron/electron) | 124k | [2 contributions](repos/electron/electron.md) | Oct 2026 |
@@ -26,7 +27,6 @@
 | [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | [2 contributions](repos/openfoodfacts/openfoodfacts-server.md) | Oct 2026 |
 | [Temps](https://github.com/gotempsh/temps) | 974 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
 | [OpenBoxes](https://github.com/openboxes/openboxes) | 940 | [2 contributions](repos/openboxes/openboxes.md) | Oct 2026 |
-| [GiveWP](https://github.com/impress-org/givewp) | 368 | [2 contributions](repos/impress-org/givewp.md) | Dec 2026 |
 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460k | [#70546](https://github.com/freeCodeCamp/freeCodeCamp/pull/70546) | Oct 2026 |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 214k | [#18192](https://github.com/yt-dlp/yt-dlp/pull/18192) | Dec 2026 |
 | [Next.js](https://github.com/vercel/next.js) | 144k | [#99916](https://github.com/vercel/next.js/pull/99916) | Oct 2026 |

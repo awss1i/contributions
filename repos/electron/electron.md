@@ -1,6 +1,6 @@
 <h1 align="center">Electron</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [92]</a> › Electron</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [93]</a> › Electron</p>
 
 <p align="center"><a href="https://github.com/electron/electron">electron/electron</a> · 124k stars · 2 contributions</p>
 

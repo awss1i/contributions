@@ -1,6 +1,6 @@
 <h1 align="center">Open Food Facts</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [92]</a> › Open Food Facts</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [93]</a> › Open Food Facts</p>
 
 <p align="center"><a href="https://github.com/openfoodfacts/openfoodfacts-server">openfoodfacts/openfoodfacts-server</a> · 1.2k stars · 2 contributions</p>
 
