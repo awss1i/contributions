@@ -25,7 +25,7 @@
 | [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | 6.5k | [2 contributions](repos/rlaope/oh-my-hermes.md) | Sep 2026 |
 | [rusEFI](https://github.com/rusefi/rusefi) | 1.2k | [2 contributions](repos/rusefi/rusefi.md) | Oct 2026 |
 | [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | [2 contributions](repos/openfoodfacts/openfoodfacts-server.md) | Oct 2026 |
-| [Temps](https://github.com/gotempsh/temps) | 974 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
+| [Temps](https://github.com/gotempsh/temps) | 976 | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
 | [OpenBoxes](https://github.com/openboxes/openboxes) | 940 | [2 contributions](repos/openboxes/openboxes.md) | Oct 2026 |
 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460k | [#70546](https://github.com/freeCodeCamp/freeCodeCamp/pull/70546) | Oct 2026 |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 214k | [#18192](https://github.com/yt-dlp/yt-dlp/pull/18192) | Dec 2026 |
@@ -43,7 +43,7 @@
 | [Raspberry Pi Linux](https://github.com/raspberrypi/linux) | 13k | [#7686](https://github.com/raspberrypi/linux/pull/7686) | Oct 2026 |
 | [F Prime](https://github.com/nasa/fprime) | 12k | [#6106](https://github.com/nasa/fprime/pull/6106) | Oct 2026 |
 | [OpenRig](https://github.com/mvschwarz/openrig) | 9.1k | [#817](https://github.com/mvschwarz/openrig/pull/817) | Oct 2026 |
-| [Astropy](https://github.com/astropy/astropy) | 5.4k | [#20514](https://github.com/astropy/astropy/pull/20514) | Oct 2026 |
+| [Astropy](https://github.com/astropy/astropy) | 5.5k | [#20514](https://github.com/astropy/astropy/pull/20514) | Oct 2026 |
 | [java-tron](https://github.com/tronprotocol/java-tron) | 4.2k | [#7045](https://github.com/tronprotocol/java-tron/pull/7045) | Oct 2026 |
 | [Scoop Main](https://github.com/ScoopInstaller/Main) | 1.9k | [#8636](https://github.com/ScoopInstaller/Main/pull/8636) | Oct 2026 |
 
