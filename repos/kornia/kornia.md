@@ -1,6 +1,6 @@
 <h1 align="center">Kornia</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [93]</a> › Kornia</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [94]</a> › Kornia</p>
 
 <p align="center"><a href="https://github.com/kornia/kornia">kornia/kornia</a> · 13k stars · 4 contributions</p>
 

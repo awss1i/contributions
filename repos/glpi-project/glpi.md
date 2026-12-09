@@ -1,6 +1,6 @@
 <h1 align="center">GLPI</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [93]</a> › GLPI</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [94]</a> › GLPI</p>
 
 <p align="center"><a href="https://github.com/glpi-project/glpi">glpi-project/glpi</a> · 6.7k stars · 4 contributions</p>
 

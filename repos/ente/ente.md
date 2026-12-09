@@ -1,6 +1,6 @@
 <h1 align="center">Ente</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [93]</a> › Ente</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [94]</a> › Ente</p>
 
 <p align="center"><a href="https://github.com/ente/ente">ente/ente</a> · 31k stars · 3 contributions</p>
 

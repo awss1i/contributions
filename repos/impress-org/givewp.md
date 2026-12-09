@@ -1,6 +1,6 @@
 <h1 align="center">GiveWP</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [93]</a> › GiveWP</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [94]</a> › GiveWP</p>
 
 <p align="center"><a href="https://github.com/impress-org/givewp">impress-org/givewp</a> · 368 stars · 3 contributions</p>
 

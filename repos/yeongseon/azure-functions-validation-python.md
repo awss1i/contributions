@@ -1,6 +1,6 @@
 <h1 align="center">Azure Functions Validation</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [93]</a> › Azure Functions Validation</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [94]</a> › Azure Functions Validation</p>
 
 <p align="center"><a href="https://github.com/yeongseon/azure-functions-validation-python">yeongseon/azure-functions-validation-python</a> · 13 stars · 4 contributions</p>
 
