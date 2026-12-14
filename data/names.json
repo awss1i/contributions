@@ -40,5 +40,6 @@
   "paperclipai/paperclip": "Paperclip",
   "sveltejs/svelte": "Svelte",
   "impress-org/givewp": "GiveWP",
-  "yt-dlp/yt-dlp": "yt-dlp"
+  "yt-dlp/yt-dlp": "yt-dlp",
+  "chromium/chromium": "Chromium"
 }
