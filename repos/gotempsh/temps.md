@@ -1,8 +1,8 @@
 <h1 align="center">Temps</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [94]</a> › Temps</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [95]</a> › Temps</p>
 
-<p align="center"><a href="https://github.com/gotempsh/temps">gotempsh/temps</a> · 986 stars · 2 contributions</p>
+<p align="center"><a href="https://github.com/gotempsh/temps">gotempsh/temps</a> · 1.1k stars · 2 contributions</p>
 
 ---
 

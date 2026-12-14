@@ -1,6 +1,6 @@
 <h1 align="center">OpenBoxes</h1>
 
-<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [94]</a> › OpenBoxes</p>
+<p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [95]</a> › OpenBoxes</p>
 
 <p align="center"><a href="https://github.com/openboxes/openboxes">openboxes/openboxes</a> · 944 stars · 2 contributions</p>
 
