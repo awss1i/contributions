@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [95]</a> › OpenBoxes</p>
 
-<p align="center"><a href="https://github.com/openboxes/openboxes">openboxes/openboxes</a> · 944 stars · 2 contributions</p>
+<p align="center"><a href="https://github.com/openboxes/openboxes">openboxes/openboxes</a> · 945 stars · 2 contributions</p>
 
 ---
 
