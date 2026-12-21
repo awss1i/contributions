@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/awss1i">Awss</a> › <a href="../../README.md">Contributions [95]</a> › Nautilus Trader</p>
 
-<p align="center"><a href="https://github.com/nautechsystems/nautilus_trader">nautechsystems/nautilus_trader</a> · 32k stars · 6 contributions</p>
+<p align="center"><a href="https://github.com/nautechsystems/nautilus_trader">nautechsystems/nautilus_trader</a> · 33k stars · 6 contributions</p>
 
 ---
 
