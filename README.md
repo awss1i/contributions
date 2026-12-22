@@ -17,7 +17,7 @@
 | [Gutenberg](https://github.com/WordPress/gutenberg) | 12k | [3 contributions](repos/WordPress/gutenberg.md) | Oct 2026 |
 | [Foundry](https://github.com/foundry-rs/foundry) | 11k | [3 contributions](repos/foundry-rs/foundry.md) | Oct 2026 |
 | [GiveWP](https://github.com/impress-org/givewp) | 369 | [3 contributions](repos/impress-org/givewp.md) | Dec 2026 |
-| [CUBRID Cookbook](https://github.com/cubrid-lab/cubrid-cookbook-python) | 30 | [3 contributions](repos/cubrid-lab/cubrid-cookbook-python.md) | Sep 2026 |
+| [CUBRID Cookbook](https://github.com/cubrid-lab/cubrid-cookbook-python) | 29 | [3 contributions](repos/cubrid-lab/cubrid-cookbook-python.md) | Sep 2026 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | 397k | [2 contributions](repos/openclaw/openclaw.md) | Oct 2026 |
 | [Electron](https://github.com/electron/electron) | 124k | [2 contributions](repos/electron/electron.md) | Oct 2026 |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 96k | [2 contributions](repos/OpenHands/OpenHands.md) | Oct 2026 |
@@ -31,7 +31,7 @@
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 217k | [#18192](https://github.com/yt-dlp/yt-dlp/pull/18192) | Dec 2026 |
 | [Next.js](https://github.com/vercel/next.js) | 144k | [#99916](https://github.com/vercel/next.js/pull/99916) | Oct 2026 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | 140k | [#30335](https://github.com/ggml-org/llama.cpp/pull/30335) | Nov 2026 |
-| [Paperclip](https://github.com/paperclipai/paperclip) | 123k | [#15348](https://github.com/paperclipai/paperclip/pull/15348) | Nov 2026 |
+| [Paperclip](https://github.com/paperclipai/paperclip) | 124k | [#15348](https://github.com/paperclipai/paperclip/pull/15348) | Nov 2026 |
 | [Neovim](https://github.com/neovim/neovim) | 105k | [#42301](https://github.com/neovim/neovim/pull/42301) | Oct 2026 |
 | [Svelte](https://github.com/sveltejs/svelte) | 90k | [#19021](https://github.com/sveltejs/svelte/pull/19021) | Nov 2026 |
 | [ClickHouse](https://github.com/ClickHouse/ClickHouse) | 52k | [#124767](https://github.com/ClickHouse/ClickHouse/pull/124767) | Oct 2026 |
