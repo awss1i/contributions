@@ -30,9 +30,9 @@
 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 461k | [#70546](https://github.com/freeCodeCamp/freeCodeCamp/pull/70546) | Oct 2026 |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 218k | [#18192](https://github.com/yt-dlp/yt-dlp/pull/18192) | Dec 2026 |
 | [Next.js](https://github.com/vercel/next.js) | 144k | [#99916](https://github.com/vercel/next.js/pull/99916) | Oct 2026 |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 140k | [#30335](https://github.com/ggml-org/llama.cpp/pull/30335) | Nov 2026 |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 141k | [#30335](https://github.com/ggml-org/llama.cpp/pull/30335) | Nov 2026 |
 | [Paperclip](https://github.com/paperclipai/paperclip) | 124k | [#15348](https://github.com/paperclipai/paperclip/pull/15348) | Nov 2026 |
-| [Neovim](https://github.com/neovim/neovim) | 104k | [#42301](https://github.com/neovim/neovim/pull/42301) | Oct 2026 |
+| [Neovim](https://github.com/neovim/neovim) | 105k | [#42301](https://github.com/neovim/neovim/pull/42301) | Oct 2026 |
 | [Svelte](https://github.com/sveltejs/svelte) | 90k | [#19021](https://github.com/sveltejs/svelte/pull/19021) | Nov 2026 |
 | [ClickHouse](https://github.com/ClickHouse/ClickHouse) | 52k | [#124767](https://github.com/ClickHouse/ClickHouse/pull/124767) | Oct 2026 |
 | [Homebrew](https://github.com/Homebrew/brew) | 51k | [#24078](https://github.com/Homebrew/brew/pull/24078) | Sep 2026 |
