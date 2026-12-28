@@ -20,7 +20,7 @@
 | [CUBRID Cookbook](https://github.com/cubrid-lab/cubrid-cookbook-python) | 29 | [3 contributions](repos/cubrid-lab/cubrid-cookbook-python.md) | Sep 2026 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | 397k | [2 contributions](repos/openclaw/openclaw.md) | Oct 2026 |
 | [Electron](https://github.com/electron/electron) | 125k | [2 contributions](repos/electron/electron.md) | Oct 2026 |
-| [OpenHands](https://github.com/OpenHands/OpenHands) | 96k | [2 contributions](repos/OpenHands/OpenHands.md) | Oct 2026 |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | 97k | [2 contributions](repos/OpenHands/OpenHands.md) | Oct 2026 |
 | [Lichess](https://github.com/lichess-org/lila) | 19k | [2 contributions](repos/lichess-org/lila.md) | Oct 2026 |
 | [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | 6.9k | [2 contributions](repos/rlaope/oh-my-hermes.md) | Sep 2026 |
 | [rusEFI](https://github.com/rusefi/rusefi) | 1.2k | [2 contributions](repos/rusefi/rusefi.md) | Oct 2026 |
@@ -33,7 +33,7 @@
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | 141k | [#30335](https://github.com/ggml-org/llama.cpp/pull/30335) | Nov 2026 |
 | [Paperclip](https://github.com/paperclipai/paperclip) | 125k | [#15348](https://github.com/paperclipai/paperclip/pull/15348) | Nov 2026 |
 | [Neovim](https://github.com/neovim/neovim) | 105k | [#42301](https://github.com/neovim/neovim/pull/42301) | Oct 2026 |
-| [Svelte](https://github.com/sveltejs/svelte) | 90k | [#19021](https://github.com/sveltejs/svelte/pull/19021) | Nov 2026 |
+| [Svelte](https://github.com/sveltejs/svelte) | 91k | [#19021](https://github.com/sveltejs/svelte/pull/19021) | Nov 2026 |
 | [ClickHouse](https://github.com/ClickHouse/ClickHouse) | 52k | [#124767](https://github.com/ClickHouse/ClickHouse/pull/124767) | Oct 2026 |
 | [Homebrew](https://github.com/Homebrew/brew) | 51k | [#24078](https://github.com/Homebrew/brew/pull/24078) | Sep 2026 |
 | [Black](https://github.com/psf/black) | 42k | [#5521](https://github.com/psf/black/pull/5521) | Oct 2026 |
