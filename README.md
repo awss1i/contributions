@@ -26,7 +26,7 @@
 | [rusEFI](https://github.com/rusefi/rusefi) | 1.2k | [2 contributions](repos/rusefi/rusefi.md) | Oct 2026 |
 | [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | [2 contributions](repos/openfoodfacts/openfoodfacts-server.md) | Oct 2026 |
 | [Temps](https://github.com/gotempsh/temps) | 1.2k | [2 contributions](repos/gotempsh/temps.md) | Oct 2026 |
-| [OpenBoxes](https://github.com/openboxes/openboxes) | 952 | [2 contributions](repos/openboxes/openboxes.md) | Oct 2026 |
+| [OpenBoxes](https://github.com/openboxes/openboxes) | 953 | [2 contributions](repos/openboxes/openboxes.md) | Oct 2026 |
 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 461k | [#70546](https://github.com/freeCodeCamp/freeCodeCamp/pull/70546) | Oct 2026 |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 219k | [#18192](https://github.com/yt-dlp/yt-dlp/pull/18192) | Dec 2026 |
 | [Next.js](https://github.com/vercel/next.js) | 144k | [#99916](https://github.com/vercel/next.js/pull/99916) | Oct 2026 |
